@@ -11,5 +11,8 @@
   * Executing Raw SQLs
   * Transactions
 * Working with Meta-Data
-  * Query meta-data
+  * Querying schemas
+  * Querying tables
+  * Querying primary key constraints
+  * Querying foreign key constraints
 * Promise and callbacks
