@@ -5,8 +5,11 @@
   * Defining 'insert' statements
   * Defining 'update' statements
   * Defining 'delete' statements
-* Executing statements
-* Executing Raw SQLs
+* Connecting databases
+  * Configuring connection pool
+  * Executing statements
+  * Executing Raw SQLs
+  * Transactions
 * Working with Meta-Data
   * Query meta-data
 * Promise and callbacks
